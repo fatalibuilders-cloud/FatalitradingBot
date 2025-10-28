@@ -1,0 +1,2 @@
+# FatalitradingBot
+Trading
